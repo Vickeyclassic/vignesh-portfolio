@@ -34,3 +34,6 @@ no social image is advertised without a dedicated preview asset.
 
 References: [Vite on Vercel](https://vercel.com/docs/frameworks/frontend/vite),
 [Hobby plan](https://vercel.com/docs/plans/hobby).
+
+Verified production URL: https://vignesh-portfolio-theta-red.vercel.app/ (Vercel Hobby).
+
